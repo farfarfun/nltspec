@@ -256,7 +256,7 @@ class DictSerializable:
         return dataclass_to_dict(self)
 
     @classmethod
-    def from_dict(  # noqa: PYI019  # Python 3.10 compatibility
+    def from_dict(  # noqa: PYI019
         cls: type[T], data: Mapping[str, Any], *, strict: bool = False
     ) -> T:
         """由 dict 构造当前类的实例。
